@@ -38,5 +38,5 @@ jobs:
         with:
           name: SAT-Billing-Apple-Builds
           path: |
-            build/macos/Build/Products/Release/SAT_Billing_macOS.zip
             SAT_Billing_iOS.ipa
+            build/macos/Build/Products/Release/SAT_Billing_macOS.zip
